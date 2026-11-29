@@ -10,12 +10,12 @@ Plain HTML, CSS and JavaScript. No frameworks, no build step, no npm.
 |---|---|
 | `index.html` | All the content of the site (projects, experience, about, contact) |
 | `style.css` | All the design: colours, fonts, layout, mobile version |
-| `script.js` | The moving parts: the glowing network in the hero, the rotating words, sections fading in as you scroll, the menu bar background, and the contact form |
+| `script.js` | The moving parts: the rotating words in the hero, sections fading in as you scroll, the menu bar line, and the contact form |
 | `404.html` | The page people see if they open a link that doesn't exist |
 | `robots.txt`, `sitemap.xml` | Help search engines find and index the site |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `assets/` | CV, paper, certificate, favicon and the social share image (`og.png`) |
-| `fonts/` | Fraunces and Hanken Grotesk, self-hosted (SIL Open Font License, see the `OFL-*.txt` files) |
+| `fonts/` | Hanken Grotesk, self-hosted (SIL Open Font License, see `OFL-HankenGrotesk.txt`) |
 
 ## Editing
 
