@@ -1,219 +1,303 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Linda Sharaf | Front-end and full-stack developer</title>
-  <meta name="description" content="Linda Sharaf, Computer Science student at An-Najah National University. Front-end and full-stack developer working on AI-assisted SaaS products. Open to internships and junior roles.">
+  <meta name="description" content="Linda Sharaf, Computer Science student at An-Najah National University. Front-end and full-stack developer, founder of the upcoming startup Brightora. Open to internships and junior roles.">
   <link rel="canonical" href="https://lindasharaf.github.io/">
-  <meta name="theme-color" content="#6B0F24">
+  <meta name="theme-color" content="#160A0D">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Linda Sharaf | Front-end and full-stack developer">
-  <meta property="og:description" content="Building Brightora, an AI-powered CRM, and researching honest uncertainty in wireless sensor tracking.">
+  <meta property="og:description" content="Front-end and full-stack developer. Building Brightora, my upcoming startup.">
   <meta property="og:url" content="https://lindasharaf.github.io/">
   <meta property="og:image" content="https://lindasharaf.github.io/assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/BodoniModa-Italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/Fraunces.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#work">Skip to content</a>
 
-  <header class="nav">
-    <a class="nav-name" href="#top">Linda Sharaf</a>
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="#top" aria-label="Linda Sharaf, back to top">LS</a>
     <nav aria-label="Main">
+      <a href="#brightora">Brightora</a>
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="top">
+    <!-- ============ HERO ============ -->
     <section class="hero" aria-labelledby="hero-name">
-      <div class="hero-text">
-        <p class="hero-lead">I build web products front to back, and the front is where I care most. Right now that means Brightora, an AI-powered CRM, and a research paper on honest uncertainty in sensor tracking.</p>
-        <p class="hero-meta">Final-year Computer Science, An-Najah National University. Graduating January 2027. Open to internships and junior roles.</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="#work">See my work</a>
-          <a class="btn btn-line" href="assets/Linda-Sharaf-CV.pdf" download>Download CV</a>
+      <canvas class="hero-net" id="hero-net" aria-hidden="true"></canvas>
+      <div class="orb orb-1" aria-hidden="true"></div>
+      <div class="orb orb-2" aria-hidden="true"></div>
+      <div class="orb orb-3" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <p class="hero-hello reveal-load">Hi, I'm</p>
+        <h1 id="hero-name" class="hero-name" aria-label="Linda Sharaf">
+          <span class="word">Linda</span>
+          <span class="word">Sharaf</span>
+        </h1>
+        <p class="hero-role reveal-load">
+          <span class="role-static">I'm a</span>
+          <span class="role-rotator" id="role" aria-live="off">front-end developer</span>
+        </p>
+        <p class="hero-lead reveal-load">Final-year Computer Science student at An-Najah National University, graduating January 2027. I build web products that feel good to use, and I'm launching my own startup.</p>
+        <div class="hero-actions reveal-load">
+          <a class="btn btn-glow" href="#work">See my work</a>
+          <a class="btn btn-ghost" href="assets/Linda-Sharaf-CV.pdf" download>Download CV</a>
         </div>
       </div>
-      <h1 id="hero-name" class="hero-name"><span>Linda</span><span>Sharaf</span></h1>
+
+      <a class="scroll-cue" href="#brightora" aria-label="Scroll down"><span></span></a>
     </section>
 
-    <!-- WORK -->
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Front end</span><i></i><span>AI-assisted development</span><i></i><span>SaaS</span><i></i><span>JavaScript</span><i></i><span>Node.js</span><i></i><span>PostgreSQL</span><i></i><span>Power Platform</span><i></i><span>Research</span><i></i>
+        <span>Front end</span><i></i><span>AI-assisted development</span><i></i><span>SaaS</span><i></i><span>JavaScript</span><i></i><span>Node.js</span><i></i><span>PostgreSQL</span><i></i><span>Power Platform</span><i></i><span>Research</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ BRIGHTORA TEASER ============ -->
+    <section id="brightora" class="teaser" aria-labelledby="bo-title">
+      <div class="sunrise" aria-hidden="true">
+        <div class="rays"></div>
+        <div class="sun"></div>
+        <div class="horizon"></div>
+      </div>
+      <div class="teaser-text reveal">
+        <p class="badge"><span class="pulse-dot"></span> In the making</p>
+        <h2 id="bo-title" class="teaser-title">Something bright is coming.</h2>
+        <p class="teaser-name">Brightora</p>
+        <p class="teaser-lead">My first startup. An AI-powered CRM that helps sales teams stay close to their customers. I'm building it right now, and it launches soon.</p>
+        <a class="btn btn-glow" href="#contact">Want early access? Let's talk</a>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
     <section id="work" class="section">
-      <h2 class="section-title">Selected work</h2>
+      <div class="section-head reveal">
+        <h2 class="section-title">Selected work</h2>
+        <p class="section-sub">Things I've built and researched.</p>
+      </div>
 
-      <article class="project project-feature">
-        <div class="project-head">
-          <h3>Brightora</h3>
-          <p class="project-kind">Capstone project, 2026 to 2027. In development.</p>
-        </div>
-        <div class="project-body">
-          <p>An AI-powered CRM built as a multi-tenant SaaS. It targets two problems sales teams keep running into: CRM screens that are too complex to use day to day, and customer mood and account health that nobody tracks until a deal is already lost.</p>
-          <ul class="facts">
-            <li>Each company's data is isolated down to the database, with PostgreSQL row-level security and role-based permissions on every action.</li>
-            <li>AI reads conversations to track customer sentiment and account health, and an AI sales manager explains why an employee's deals went well or badly.</li>
-            <li>An embeddable chat widget lets customers talk to the business from its own website.</li>
-            <li>An MCP interface lets outside AI assistants work inside the CRM, limited to what the key owner's role allows.</li>
-          </ul>
-          <p class="stack">Node.js, PostgreSQL, vanilla JavaScript, Claude API, Model Context Protocol</p>
-          <p class="note">The code and a public demo will be published after the capstone presentation.</p>
-        </div>
-      </article>
-
-      <article class="project project-research">
-        <div class="project-head">
-          <h3>Anchors as Live Calibrators</h3>
-          <p class="project-kind">Research paper, Wireless Networks course, 2026</p>
-        </div>
-        <figure class="diagram" aria-labelledby="diagram-cap">
-          <svg viewBox="0 0 320 320" role="img" aria-label="A grid of sixteen anchor nodes. One anchor is localized from the others to measure live error, and that error sizes a circle around the tracked target.">
-            <g class="grid-anchors">
-              <circle cx="40" cy="40" r="6"/><circle cx="120" cy="40" r="6"/><circle cx="200" cy="40" r="6"/><circle cx="280" cy="40" r="6"/>
-              <circle cx="40" cy="120" r="6"/><circle cx="200" cy="120" r="6"/><circle cx="280" cy="120" r="6"/>
-              <circle cx="40" cy="200" r="6"/><circle cx="120" cy="200" r="6"/><circle cx="200" cy="200" r="6"/><circle cx="280" cy="200" r="6"/>
-              <circle cx="40" cy="280" r="6"/><circle cx="120" cy="280" r="6"/><circle cx="200" cy="280" r="6"/><circle cx="280" cy="280" r="6"/>
-            </g>
-            <g class="self-test">
-              <line x1="120" y1="120" x2="40" y2="40"/><line x1="120" y1="120" x2="200" y2="40"/>
-              <line x1="120" y1="120" x2="40" y2="200"/><line x1="120" y1="120" x2="200" y2="200"/>
-              <circle class="anchor-test" cx="120" cy="120" r="8"/>
-              <circle class="anchor-guess" cx="131" cy="112" r="3"/>
-            </g>
-            <g class="target">
-              <circle class="ring" cx="236" cy="236" r="30"/>
-              <circle class="dot" cx="236" cy="236" r="5"/>
-            </g>
-          </svg>
-          <figcaption id="diagram-cap">Every second, each anchor is located from the others. Its known position turns that into a real error measurement, and those errors size the circle around the target.</figcaption>
-        </figure>
-        <div class="project-body">
-          <p>Sensor networks that track a moving target usually report a confidence region, but that region quietly breaks when walls appear or signals drift. My method uses the network's own anchor nodes as live calibrators, so the region stays honest without ever knowing where the target really is.</p>
-          <p>In 600 simulation runs, when walls appeared or signals drifted, the standard approaches contained the target only 2 to 15% of the time against a 90% goal. This method kept at least 97%, and it flagged a faulty anchor within 4 seconds in every run, with no false alarms.</p>
-          <p class="stack">Python, NumPy, SciPy, Matplotlib, LaTeX, conformal prediction, Kalman filtering</p>
-          <div class="links">
-            <a href="assets/Anchors-as-Live-Calibrators.pdf" download>Download the paper (PDF)</a>
-            <a href="https://github.com/lindasharaf/anchor-calibrated-wsn-tracking" target="_blank" rel="noopener">Simulation code on GitHub</a>
+      <div class="cards">
+        <!-- Arabic Wordle -->
+        <article class="card reveal">
+          <div class="card-art art-wordle" aria-hidden="true">
+            <div class="wordle-board" dir="rtl">
+              <div class="w-row">
+                <span class="tile t-present" style="--i:0">ب</span>
+                <span class="tile t-present" style="--i:1">ر</span>
+                <span class="tile t-absent"  style="--i:2">ا</span>
+                <span class="tile t-correct" style="--i:3">م</span>
+                <span class="tile t-correct" style="--i:4">ج</span>
+              </div>
+              <div class="w-row row-2">
+                <span class="tile t-correct" style="--i:0">م</span>
+                <span class="tile t-correct" style="--i:1">ب</span>
+                <span class="tile t-correct" style="--i:2">ر</span>
+                <span class="tile t-correct" style="--i:3">م</span>
+                <span class="tile t-correct" style="--i:4">ج</span>
+              </div>
+            </div>
           </div>
-        </div>
-      </article>
-
-      <article class="project project-small">
-        <div class="project-head">
-          <h3>My first website</h3>
-          <p class="project-kind">Spring semester 2025</p>
-        </div>
-        <div class="project-body">
-          <p>A rebuilt version of the first portfolio I made in Spring 2025, in its original style. It covers four earlier team projects: SQL injection practice in WebGoat, network scanning with Nmap, a machine learning spam classifier, and a database design for a multi-branch clothing store.</p>
-          <p class="stack">HTML, CSS, JavaScript</p>
-          <div class="links">
-            <a href="https://lindasharaf.github.io/first-portfolio/" target="_blank" rel="noopener">View the live site</a>
-            <a href="https://github.com/lindasharaf/first-portfolio" target="_blank" rel="noopener">Code on GitHub</a>
+          <div class="card-body">
+            <p class="card-kind">Side project, 2026</p>
+            <h3>كلمة اليوم <span class="h3-sub">Arabic Wordle</span></h3>
+            <p>An Arabic version of Wordle: guess the five-letter word of the day in six tries. Full right-to-left layout, a custom Arabic keyboard, Arabic spelling rules, flip animations, streak statistics and a shareable result grid.</p>
+            <p class="stack">HTML, CSS, vanilla JavaScript</p>
+            <div class="card-links">
+              <a class="btn btn-small btn-glow" href="https://lindasharaf.github.io/arabic-wordle/" target="_blank" rel="noopener">Play it</a>
+              <a class="link" href="https://github.com/lindasharaf/arabic-wordle" target="_blank" rel="noopener">Code on GitHub</a>
+            </div>
           </div>
-        </div>
-      </article>
+        </article>
+
+        <!-- WSN research -->
+        <article class="card reveal">
+          <div class="card-art art-wsn" aria-hidden="true">
+            <svg viewBox="0 0 300 200">
+              <defs>
+                <radialGradient id="ringFill">
+                  <stop offset="0%" stop-color="#FFB38A" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="#FFB38A" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <g class="anchors">
+                <circle cx="40" cy="35" r="5"/><circle cx="113" cy="35" r="5"/><circle cx="187" cy="35" r="5"/><circle cx="260" cy="35" r="5"/>
+                <circle cx="40" cy="100" r="5"/><circle cx="113" cy="100" r="5"/><circle cx="187" cy="100" r="5"/><circle cx="260" cy="100" r="5"/>
+                <circle cx="40" cy="165" r="5"/><circle cx="113" cy="165" r="5"/><circle cx="187" cy="165" r="5"/><circle cx="260" cy="165" r="5"/>
+              </g>
+              <g class="calib">
+                <line x1="113" y1="100" x2="40" y2="35"/><line x1="113" y1="100" x2="187" y2="35"/>
+                <line x1="113" y1="100" x2="40" y2="165"/><line x1="113" y1="100" x2="187" y2="165"/>
+                <circle cx="113" cy="100" r="8" class="calib-node"/>
+              </g>
+              <path id="track" d="M60,150 C110,60 170,170 240,70" fill="none" class="track"/>
+              <g class="target">
+                <circle r="26" fill="url(#ringFill)" class="ring-fill">
+                  <animate attributeName="r" values="22;32;24;30;22" dur="6s" repeatCount="indefinite"/>
+                </circle>
+                <circle r="26" class="ring">
+                  <animate attributeName="r" values="22;32;24;30;22" dur="6s" repeatCount="indefinite"/>
+                </circle>
+                <circle r="4.5" class="dot"/>
+                <animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1">
+                  <mpath href="#track"/>
+                </animateMotion>
+              </g>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="card-kind">Research paper, Wireless Networks, 2026</p>
+            <h3>Anchors as Live Calibrators</h3>
+            <p>Sensor networks that track a moving target report a confidence circle, but it quietly breaks when walls appear or signals drift. I used the network's own anchor nodes as live calibrators, keeping the target inside the circle at least 97% of the time in my simulations, where standard methods dropped to 2 to 15%.</p>
+            <p class="stack">Python, NumPy, SciPy, LaTeX, conformal prediction</p>
+            <div class="card-links">
+              <a class="btn btn-small btn-glow" href="assets/Anchors-as-Live-Calibrators.pdf" download>Read the paper</a>
+              <a class="link" href="https://github.com/lindasharaf/anchor-calibrated-wsn-tracking" target="_blank" rel="noopener">Code on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- First portfolio -->
+        <article class="card reveal">
+          <div class="card-art art-first" aria-hidden="true">
+            <div class="mini-window">
+              <div class="mini-bar"><i></i><i></i><i></i></div>
+              <div class="mini-page">
+                <p class="mini-name">Linda Sharaf</p>
+                <div class="mini-boxes"><span></span><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-kind">Where I started, Spring 2025</p>
+            <h3>My first portfolio</h3>
+            <p>A rebuilt version of the first portfolio I made, in its original pink and burgundy style. It covers four early team projects: SQL injection practice in WebGoat, network scanning with Nmap, a spam classifier, and a database design for a clothing store.</p>
+            <p class="stack">HTML, CSS, JavaScript</p>
+            <div class="card-links">
+              <a class="btn btn-small btn-glow" href="https://lindasharaf.github.io/first-portfolio/" target="_blank" rel="noopener">Visit it</a>
+              <a class="link" href="https://github.com/lindasharaf/first-portfolio" target="_blank" rel="noopener">Code on GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- EXPERIENCE -->
+    <!-- ============ EXPERIENCE ============ -->
     <section id="experience" class="section">
-      <h2 class="section-title">Experience</h2>
+      <div class="section-head reveal">
+        <h2 class="section-title">Experience</h2>
+        <p class="section-sub">Where I've worked so far.</p>
+      </div>
       <ol class="timeline">
-        <li>
+        <li class="reveal">
           <p class="when">Jul to Aug 2026</p>
-          <div>
-            <h3>Power Platform and Software Developer Intern</h3>
-            <p class="where">Fratello Software House</p>
-            <p>Customized Microsoft Dynamics 365 and Dataverse solutions with JavaScript and FetchXML, and configured Power Platform features such as Business Process Flows to streamline everyday operations.</p>
-          </div>
+          <h3>Power Platform and Software Developer Intern</h3>
+          <p class="where">Fratello Software House</p>
+          <p>Customized Microsoft Dynamics 365 and Dataverse solutions with JavaScript and FetchXML, and set up Power Platform features such as Business Process Flows.</p>
         </li>
-        <li>
+        <li class="reveal">
           <p class="when">Jul 2024 to Jul 2025</p>
-          <div>
-            <h3>Sales and Marketing Specialist</h3>
-            <p class="where">Mediphora</p>
-            <p>Explained procedures and pricing to patients, and worked with the marketing team on materials presenting hospital facilities.</p>
-          </div>
+          <h3>Sales and Marketing Specialist</h3>
+          <p class="where">Mediphora</p>
+          <p>Explained procedures and pricing to patients, and worked with the marketing team on materials presenting hospital facilities.</p>
         </li>
-        <li>
+        <li class="reveal">
           <p class="when">Aug to Sep 2024</p>
-          <div>
-            <h3>Full-Stack Developer, internship program</h3>
-            <p class="where">EarTech Information Technology</p>
-            <p>Built Python games using object-oriented design, designed the front end of a music app in HTML, CSS and JavaScript, and connected it to a SQL database.</p>
-          </div>
+          <h3>Full-Stack Developer, internship program</h3>
+          <p class="where">EarTech Information Technology</p>
+          <p>Built Python games with object-oriented design, designed a music app front end in HTML, CSS and JavaScript, and connected it to a SQL database.</p>
         </li>
       </ol>
     </section>
 
-    <!-- ABOUT -->
+    <!-- ============ ABOUT ============ -->
     <section id="about" class="section">
-      <h2 class="section-title">About</h2>
+      <div class="section-head reveal">
+        <h2 class="section-title">About me</h2>
+        <p class="section-sub">Istanbul, then Nablus.</p>
+      </div>
       <div class="about">
-        <div class="about-text">
-          <p>I started studying software engineering at Istinye University in Istanbul, then moved home to Nablus to finish a Computer Science degree at An-Najah National University.</p>
-          <p>I work across the full stack and in Microsoft Power Platform, but I am happiest on the front end, where a product either makes sense to people or it doesn't. I use AI tools as part of how I build, and I like building SaaS products that someone could actually run a business on.</p>
-          <p>I speak Arabic and Turkish natively, English fluently, and Spanish at B1 level.</p>
+        <div class="about-text reveal">
+          <p class="about-big">I started in software engineering at Istinye University in Istanbul, then came home to Nablus to finish Computer Science at An-Najah.</p>
+          <p>I work across the full stack and in Microsoft Power Platform, but the front end is where I'm happiest: it's where a product either makes sense to people or it doesn't. I use AI tools as part of how I build, and I love building SaaS products someone could run a business on.</p>
+          <ul class="langs">
+            <li><b>Arabic</b> native</li>
+            <li><b>Turkish</b> native</li>
+            <li><b>English</b> fluent</li>
+            <li><b>Spanish</b> B1</li>
+          </ul>
         </div>
-        <dl class="skills">
-          <div><dt>Front end</dt><dd>HTML, CSS, JavaScript, Next.js, responsive and accessible UI, Figma</dd></div>
-          <div><dt>Back end and data</dt><dd>Node.js, Python, FastAPI, REST APIs, SQL, PostgreSQL, Supabase</dd></div>
-          <div><dt>Microsoft</dt><dd>Power Platform, Dynamics 365, Dataverse, FetchXML</dd></div>
-          <div><dt>AI</dt><dd>Claude API, Model Context Protocol, AI-assisted development</dd></div>
-          <div><dt>Also</dt><dd>C, C++, Git and GitHub, LaTeX, NumPy, SciPy, Matplotlib</dd></div>
-        </dl>
+        <div class="skill-groups reveal">
+          <div class="skill-group"><h3>Front end</h3><p><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Next.js</span><span>Responsive UI</span><span>Figma</span></p></div>
+          <div class="skill-group"><h3>Back end and data</h3><p><span>Node.js</span><span>Python</span><span>FastAPI</span><span>REST APIs</span><span>SQL</span><span>PostgreSQL</span><span>Supabase</span></p></div>
+          <div class="skill-group"><h3>Microsoft</h3><p><span>Power Platform</span><span>Dynamics 365</span><span>Dataverse</span><span>FetchXML</span></p></div>
+          <div class="skill-group"><h3>AI</h3><p><span>Claude API</span><span>Model Context Protocol</span><span>AI-assisted development</span></p></div>
+          <div class="skill-group"><h3>Also</h3><p><span>C</span><span>C++</span><span>Git and GitHub</span><span>LaTeX</span><span>NumPy</span><span>SciPy</span></p></div>
+        </div>
       </div>
     </section>
 
-    <!-- EDUCATION -->
+    <!-- ============ EDUCATION ============ -->
     <section id="education" class="section">
-      <h2 class="section-title">Education and certificates</h2>
+      <div class="section-head reveal">
+        <h2 class="section-title">Education</h2>
+        <p class="section-sub">Degrees and certificates.</p>
+      </div>
       <div class="edu">
-        <div class="edu-col">
-          <div class="edu-item">
-            <h3>BSc Computer Science</h3>
-            <p class="where">An-Najah National University, Nablus</p>
-            <p class="when">2024 to January 2027 (expected)</p>
-          </div>
-          <div class="edu-item">
-            <h3>Software Engineering, first two years</h3>
-            <p class="where">Istinye University, Istanbul</p>
-            <p class="when">2022 to 2024</p>
-          </div>
+        <div class="edu-card reveal">
+          <h3>BSc Computer Science</h3>
+          <p class="where">An-Najah National University, Nablus</p>
+          <p class="when">2024 to January 2027 (expected)</p>
         </div>
-        <div class="edu-col">
-          <div class="edu-item">
-            <h3>Coding and Cybersecurity Internship Bootcamp</h3>
-            <p class="where">EarTech Information Technology, certificate of achievement</p>
-            <p class="when">August 2024. <a href="assets/EarTech-certificate.pdf" target="_blank" rel="noopener">View certificate</a></p>
-          </div>
-          <div class="edu-item">
-            <h3>Learn C++</h3>
-            <p class="where">Codecademy, course completed</p>
-          </div>
+        <div class="edu-card reveal">
+          <h3>Software Engineering</h3>
+          <p class="where">Istinye University, Istanbul</p>
+          <p class="when">2022 to 2024</p>
+        </div>
+        <div class="edu-card reveal">
+          <h3>Coding and Cybersecurity Internship Bootcamp</h3>
+          <p class="where">EarTech Information Technology</p>
+          <p class="when">August 2024. <a class="link" href="assets/EarTech-certificate.pdf" target="_blank" rel="noopener">View certificate</a></p>
+        </div>
+        <div class="edu-card reveal">
+          <h3>Learn C++</h3>
+          <p class="where">Codecademy</p>
+          <p class="when">Course completed</p>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
-      <h2 class="section-title">Get in touch</h2>
-      <div class="contact-grid">
-        <div class="contact-text">
-          <p>I'm looking for internships and junior front-end or full-stack roles. Send a message here or write to me directly.</p>
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact">
+      <div class="orb orb-c1" aria-hidden="true"></div>
+      <div class="orb orb-c2" aria-hidden="true"></div>
+      <div class="contact-inner">
+        <div class="contact-text reveal">
+          <h2 class="contact-title">Let's build something.</h2>
+          <p>I'm looking for internships and junior front-end or full-stack roles. Curious about Brightora? Ask me anything.</p>
           <ul class="contact-links">
             <li><a href="mailto:lindasharaf@hotmail.com">lindasharaf@hotmail.com</a></li>
             <li><a href="https://www.linkedin.com/in/linda-sharaf" target="_blank" rel="noopener">LinkedIn</a></li>
             <li><a href="https://github.com/lindasharaf" target="_blank" rel="noopener">GitHub</a></li>
-            <li><a href="assets/Linda-Sharaf-CV.pdf" download>Download CV (PDF)</a></li>
+            <li><a href="assets/Linda-Sharaf-CV.pdf" download>Download CV</a></li>
           </ul>
         </div>
-        <form class="form" id="contact-form" action="https://formsubmit.co/lindasharaf@hotmail.com" method="POST">
+        <form class="form reveal" id="contact-form" action="https://formsubmit.co/lindasharaf@hotmail.com" method="POST">
           <input type="hidden" name="_subject" value="New message from your portfolio">
           <input type="hidden" name="_template" value="table">
           <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -223,7 +307,7 @@
           <input id="f-email" name="email" type="email" required autocomplete="email">
           <label for="f-message">Message</label>
           <textarea id="f-message" name="message" rows="5" required></textarea>
-          <button class="btn btn-solid" type="submit">Send message</button>
+          <button class="btn btn-glow" type="submit">Send message</button>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
